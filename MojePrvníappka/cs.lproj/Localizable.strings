@@ -1,0 +1,15 @@
+"nav.decks.title" = "Balíčky";
+"cards.empty" = "Žádné otázky v balíčku";
+"button.previous" = "Předchozí";
+"button.next" = "Další";
+"button.addCard" = "Přidat otázku";
+"section.question" = "Otázka";
+"nav.card.new" = "Nová otázka";
+"button.close" = "Zavřít";
+"button.save" = "Uložit";
+"section.name" = "Název";
+"placeholder.deck.family" = "Rodinné";
+"section.emoji" = "Emoji";
+"section.color.hex" = "Barva (hex)";
+"placeholder.color.hex" = "#E74C3C";
+"nav.deck.new" = "Nový balíček";

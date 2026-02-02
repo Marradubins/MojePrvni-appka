@@ -1,0 +1,26 @@
+{
+  "decks": [
+    { "id": "D1000000-0000-0000-0000-000000000001", "name": "Spicy", "emoji": "🌶", "colorHex": "#E74C3C" },
+    { "id": "D2000000-0000-0000-0000-000000000002", "name": "Rodinné", "emoji": "👨‍👩‍👧‍👦", "colorHex": "#27AE60" },
+    { "id": "D3000000-0000-0000-0000-000000000003", "name": "Ze života", "emoji": "🌍", "colorHex": "#2980B9" }
+  ],
+  "cards": [
+    { "id": "C1000001-0000-0000-0000-000000000001", "text": "Nikdy jsem nepolíbil(a) někoho na první schůzce.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D1000000-0000-0000-0000-000000000001" },
+    { "id": "C1000002-0000-0000-0000-000000000002", "text": "Nikdy jsem neposlal(a) trapnou zprávu omylem nesprávné osobě.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D1000000-0000-0000-0000-000000000001" },
+    { "id": "C1000003-0000-0000-0000-000000000003", "text": "Nikdy jsem nespal(a) do oběda po večírku.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D1000000-0000-0000-0000-000000000001" },
+    { "id": "C1000004-0000-0000-0000-000000000004", "text": "Nikdy jsem neflirtoval(a) s někým v práci/ve škole.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D1000000-0000-0000-0000-000000000001" },
+    { "id": "C1000005-0000-0000-0000-000000000005", "text": "Nikdy jsem nelhal(a) o svém věku, abych se někam dostal(a).", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D1000000-0000-0000-0000-000000000001" },
+
+    { "id": "C2000001-0000-0000-0000-000000000001", "text": "Nikdy jsem nezapomněl(a) na narozeniny člena rodiny.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D2000000-0000-0000-0000-000000000002" },
+    { "id": "C2000002-0000-0000-0000-000000000002", "text": "Nikdy jsem nerozbil(a) doma něco a nepřiznal(a) se.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D2000000-0000-0000-0000-000000000002" },
+    { "id": "C2000003-0000-0000-0000-000000000003", "text": "Nikdy jsem nesnědl(a) něčí jídlo z lednice bez dovolení.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D2000000-0000-0000-0000-000000000002" },
+    { "id": "C2000004-0000-0000-0000-000000000004", "text": "Nikdy jsem se nepohádal(a) s rodičem kvůli maličkosti.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D2000000-0000-0000-0000-000000000002" },
+    { "id": "C2000005-0000-0000-0000-000000000005", "text": "Nikdy jsem se nevydával(a) za nemocného, abych nemusel(a) do školy.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D2000000-0000-0000-0000-000000000002" },
+
+    { "id": "C3000001-0000-0000-0000-000000000001", "text": "Nikdy jsem necestoval(a) sám/sama do cizí země.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D3000000-0000-0000-0000-000000000003" },
+    { "id": "C3000002-0000-0000-0000-000000000002", "text": "Nikdy jsem nevyhrál(a) žádnou soutěž.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D3000000-0000-0000-0000-000000000003" },
+    { "id": "C3000003-0000-0000-0000-000000000003", "text": "Nikdy jsem neztratil(a) peněženku nebo klíče.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D3000000-0000-0000-0000-000000000003" },
+    { "id": "C3000004-0000-0000-0000-000000000004", "text": "Nikdy jsem nešel/šla na koncert svého oblíbeného interpreta.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D3000000-0000-0000-0000-000000000003" },
+    { "id": "C3000005-0000-0000-0000-000000000005", "text": "Nikdy jsem nespal(a) pod širákem.", "createdAt": "2024-01-01T00:00:00Z", "deckID": "D3000000-0000-0000-0000-000000000003" }
+  ]
+}
